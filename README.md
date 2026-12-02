@@ -14,3 +14,10 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+## Research notes
+
+[Research pages](https://erfano1991.github.io/)
+
+- [A smooth counterexample for real-bid token auctions](https://github.com/erfano1991/token-auction-counterexample)
+- [An exceptional magnetic-axis radius in Family 3](https://github.com/erfano1991/family3-axis-note)
